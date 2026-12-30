@@ -1,0 +1,666 @@
+{
+  "screens": [
+    {
+      "width": 1440,
+      "height": 900,
+      "w": 1440,
+      "h": 900,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        1230,
+        615
+      ],
+      "sampledColours": 272,
+      "label": "start"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "w": 1440,
+      "h": 900,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        1230,
+        615
+      ],
+      "sampledColours": 364,
+      "label": "echo"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "w": 1440,
+      "h": 900,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        1230,
+        615
+      ],
+      "sampledColours": 385,
+      "label": "relay"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "w": 390,
+      "h": 844,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        368,
+        421.1875
+      ],
+      "sampledColours": 192,
+      "label": "start"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "w": 390,
+      "h": 844,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        368,
+        421.1875
+      ],
+      "sampledColours": 201,
+      "label": "echo"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "w": 390,
+      "h": 844,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        368,
+        421.1875
+      ],
+      "sampledColours": 213,
+      "label": "relay"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "w": 1366,
+      "h": 768,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        1206,
+        603
+      ],
+      "sampledColours": 272,
+      "label": "adjust"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "w": 1366,
+      "h": 768,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        1206,
+        603
+      ],
+      "sampledColours": 356,
+      "label": "replay"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "w": 1024,
+      "h": 768,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        988,
+        494
+      ],
+      "sampledColours": 250,
+      "label": "adjust"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "w": 1024,
+      "h": 768,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        988,
+        494
+      ],
+      "sampledColours": 311,
+      "label": "replay"
+    },
+    {
+      "width": 960,
+      "height": 620,
+      "w": 960,
+      "h": 620,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        910,
+        455
+      ],
+      "sampledColours": 247,
+      "label": "adjust"
+    },
+    {
+      "width": 960,
+      "height": 620,
+      "w": 960,
+      "h": 620,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        910,
+        455
+      ],
+      "sampledColours": 316,
+      "label": "replay"
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "w": 820,
+      "h": 1180,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        784,
+        392
+      ],
+      "sampledColours": 229,
+      "label": "adjust"
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "w": 820,
+      "h": 1180,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        784,
+        392
+      ],
+      "sampledColours": 288,
+      "label": "replay"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "w": 768,
+      "h": 1024,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        732,
+        366
+      ],
+      "sampledColours": 225,
+      "label": "adjust"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "w": 768,
+      "h": 1024,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        732,
+        366
+      ],
+      "sampledColours": 278,
+      "label": "replay"
+    },
+    {
+      "width": 744,
+      "height": 965,
+      "w": 744,
+      "h": 965,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        722,
+        540
+      ],
+      "sampledColours": 225,
+      "label": "adjust"
+    },
+    {
+      "width": 744,
+      "height": 965,
+      "w": 744,
+      "h": 965,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        722,
+        540
+      ],
+      "sampledColours": 293,
+      "label": "replay"
+    },
+    {
+      "width": 670,
+      "height": 840,
+      "w": 670,
+      "h": 840,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        648,
+        520.796875
+      ],
+      "sampledColours": 205,
+      "label": "adjust"
+    },
+    {
+      "width": 670,
+      "height": 840,
+      "w": 670,
+      "h": 840,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        648,
+        520.796875
+      ],
+      "sampledColours": 252,
+      "label": "replay"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "w": 844,
+      "h": 390,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        650,
+        325
+      ],
+      "sampledColours": 203,
+      "label": "adjust"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "w": 844,
+      "h": 390,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        650,
+        325
+      ],
+      "sampledColours": 210,
+      "label": "replay"
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "w": 667,
+      "h": 375,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        620,
+        310
+      ],
+      "sampledColours": 193,
+      "label": "adjust"
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "w": 667,
+      "h": 375,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        620,
+        310
+      ],
+      "sampledColours": 232,
+      "label": "replay"
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "w": 568,
+      "h": 320,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        510,
+        255
+      ],
+      "sampledColours": 189,
+      "label": "adjust"
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "w": 568,
+      "h": 320,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        510,
+        255
+      ],
+      "sampledColours": 213,
+      "label": "replay"
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "w": 430,
+      "h": 932,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        408,
+        464.390625
+      ],
+      "sampledColours": 194,
+      "label": "adjust"
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "w": 430,
+      "h": 932,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        408,
+        464.390625
+      ],
+      "sampledColours": 216,
+      "label": "replay"
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "w": 375,
+      "h": 667,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        353,
+        405
+      ],
+      "sampledColours": 166,
+      "label": "adjust"
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "w": 375,
+      "h": 667,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        353,
+        405
+      ],
+      "sampledColours": 195,
+      "label": "replay"
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "w": 360,
+      "h": 740,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        338,
+        388.796875
+      ],
+      "sampledColours": 174,
+      "label": "adjust"
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "w": 360,
+      "h": 740,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        338,
+        388.796875
+      ],
+      "sampledColours": 189,
+      "label": "replay"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "w": 320,
+      "h": 568,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        298,
+        345.59375
+      ],
+      "sampledColours": 160,
+      "label": "adjust"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "w": 320,
+      "h": 568,
+      "clipped": false,
+      "collisions": [],
+      "game": [
+        298,
+        345.59375
+      ],
+      "sampledColours": 183,
+      "label": "replay"
+    }
+  ],
+  "evidence": [
+    "desk-start.png",
+    "shadow.png",
+    "desk-relay.png",
+    "receipt.png",
+    "phone-start.png",
+    "phone-relay.png",
+    "test-844.png",
+    "test-320.png"
+  ],
+  "steps": [
+    "1440 boot true",
+    "1440 start fits",
+    "1440 start readable controls ",
+    "1440 start picture",
+    "desk guide",
+    "desk miss",
+    "desk pause",
+    "desk station 0 receipt",
+    "desk stamps 0",
+    "desk plate required",
+    "desk echo started",
+    "desk echo paused",
+    "desk permanent bridge",
+    "1440 echo fits",
+    "1440 echo readable controls ",
+    "1440 echo picture",
+    "desk station 1 receipt",
+    "desk stamps 1",
+    "desk relay active",
+    "1440 relay fits",
+    "1440 relay readable controls ",
+    "1440 relay picture",
+    "desk station 2 receipt",
+    "desk stamps 2",
+    "desk all letters",
+    "desk fresh trip",
+    "390 boot true",
+    "390 start fits",
+    "390 start readable controls ",
+    "390 start picture",
+    "phone guide",
+    "phone miss",
+    "phone pause",
+    "phone station 0 receipt",
+    "phone stamps 0",
+    "phone plate required",
+    "phone echo started",
+    "phone echo paused",
+    "phone permanent bridge",
+    "390 echo fits",
+    "390 echo readable controls ",
+    "390 echo picture",
+    "phone station 1 receipt",
+    "phone stamps 1",
+    "phone relay active",
+    "390 relay fits",
+    "390 relay readable controls ",
+    "390 relay picture",
+    "phone station 2 receipt",
+    "phone stamps 2",
+    "phone all letters",
+    "phone fresh trip",
+    "1366 boot true",
+    "1366 adjust fits",
+    "1366 adjust readable controls ",
+    "1366 adjust picture",
+    "stage 2 1366",
+    "1366 replay fits",
+    "1366 replay readable controls ",
+    "1366 replay picture",
+    "1024 boot true",
+    "1024 adjust fits",
+    "1024 adjust readable controls ",
+    "1024 adjust picture",
+    "stage 2 1024",
+    "1024 replay fits",
+    "1024 replay readable controls ",
+    "1024 replay picture",
+    "960 boot true",
+    "960 adjust fits",
+    "960 adjust readable controls ",
+    "960 adjust picture",
+    "stage 2 960",
+    "960 replay fits",
+    "960 replay readable controls ",
+    "960 replay picture",
+    "820 boot true",
+    "820 adjust fits",
+    "820 adjust readable controls ",
+    "820 adjust picture",
+    "stage 2 820",
+    "820 replay fits",
+    "820 replay readable controls ",
+    "820 replay picture",
+    "768 boot true",
+    "768 adjust fits",
+    "768 adjust readable controls ",
+    "768 adjust picture",
+    "stage 2 768",
+    "768 replay fits",
+    "768 replay readable controls ",
+    "768 replay picture",
+    "744 boot true",
+    "744 adjust fits",
+    "744 adjust readable controls ",
+    "744 adjust picture",
+    "stage 2 744",
+    "744 replay fits",
+    "744 replay readable controls ",
+    "744 replay picture",
+    "670 boot true",
+    "670 adjust fits",
+    "670 adjust readable controls ",
+    "670 adjust picture",
+    "stage 2 670",
+    "670 replay fits",
+    "670 replay readable controls ",
+    "670 replay picture",
+    "844 boot true",
+    "844 adjust fits",
+    "844 adjust readable controls ",
+    "844 adjust picture",
+    "stage 2 844",
+    "844 replay fits",
+    "844 replay readable controls ",
+    "844 replay picture",
+    "667 boot true",
+    "667 adjust fits",
+    "667 adjust readable controls ",
+    "667 adjust picture",
+    "stage 2 667",
+    "667 replay fits",
+    "667 replay readable controls ",
+    "667 replay picture",
+    "568 boot true",
+    "568 adjust fits",
+    "568 adjust readable controls ",
+    "568 adjust picture",
+    "stage 2 568",
+    "568 replay fits",
+    "568 replay readable controls ",
+    "568 replay picture",
+    "430 boot true",
+    "430 adjust fits",
+    "430 adjust readable controls ",
+    "430 adjust picture",
+    "stage 2 430",
+    "430 replay fits",
+    "430 replay readable controls ",
+    "430 replay picture",
+    "375 boot true",
+    "375 adjust fits",
+    "375 adjust readable controls ",
+    "375 adjust picture",
+    "stage 2 375",
+    "375 replay fits",
+    "375 replay readable controls ",
+    "375 replay picture",
+    "360 boot true",
+    "360 adjust fits",
+    "360 adjust readable controls ",
+    "360 adjust picture",
+    "stage 2 360",
+    "360 replay fits",
+    "360 replay readable controls ",
+    "360 replay picture",
+    "320 boot true",
+    "320 adjust fits",
+    "320 adjust readable controls ",
+    "320 adjust picture",
+    "stage 2 320",
+    "320 replay fits",
+    "320 replay readable controls ",
+    "320 replay picture",
+    "1280 boot false",
+    "escape pauses",
+    "live restart",
+    "no runtime errors",
+    "no off-page requests"
+  ],
+  "errors": [],
+  "network": [],
+  "touch": "Chromium simulated touch with pointer hold, not a physical phone",
+  "chromium": "151.0.7922.34",
+  "status": "pass"
+}

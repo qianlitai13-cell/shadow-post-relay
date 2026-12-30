@@ -1,0 +1,545 @@
+{
+  "tickHz": 120,
+  "rates": [
+    30,
+    60,
+    120
+  ],
+  "runs": [
+    {
+      "name": "风起台",
+      "ticks": 403,
+      "stamps": 3,
+      "jumps": 4,
+      "fallbacks": 0,
+      "echoFrames": 0,
+      "events": [
+        {
+          "tick": 47,
+          "x": 187.696,
+          "feet": 467.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 105,
+          "x": 333.663,
+          "feet": 354.508,
+          "floor": -1,
+          "event": [
+            "stamp0"
+          ]
+        },
+        {
+          "tick": 119,
+          "x": 368.896,
+          "feet": 389,
+          "floor": 1,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 139,
+          "x": 419.229,
+          "feet": 383.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 204,
+          "x": 582.812,
+          "feet": 285.004,
+          "floor": -1,
+          "event": [
+            "stamp1"
+          ]
+        },
+        {
+          "tick": 211,
+          "x": 600.429,
+          "feet": 305,
+          "floor": 2,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 223,
+          "x": 630.629,
+          "feet": 299.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 315,
+          "x": 862.162,
+          "feet": 313.654,
+          "floor": -1,
+          "event": [
+            "stamp2"
+          ]
+        },
+        {
+          "tick": 326,
+          "x": 889.846,
+          "feet": 380,
+          "floor": 3,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 327,
+          "x": 892.362,
+          "feet": 374.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 398,
+          "x": 1071.046,
+          "feet": 292,
+          "floor": 4,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 403,
+          "x": 1083.629,
+          "feet": 292,
+          "floor": 4,
+          "event": [
+            "signed"
+          ]
+        }
+      ],
+      "frameCounts": [
+        {
+          "hz": 30,
+          "frames": 101
+        },
+        {
+          "hz": 60,
+          "frames": 202
+        },
+        {
+          "hz": 120,
+          "frames": 403
+        },
+        {
+          "hz": "variable",
+          "frames": 187
+        }
+      ]
+    },
+    {
+      "name": "雾钟亭",
+      "ticks": 538,
+      "stamps": 3,
+      "jumps": 4,
+      "fallbacks": 0,
+      "echoFrames": 76,
+      "events": [
+        {
+          "tick": 5,
+          "x": 307.479,
+          "feet": 460.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 72,
+          "x": 146.387,
+          "feet": 365,
+          "floor": 1,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 76,
+          "x": 136.321,
+          "feet": 365,
+          "floor": 1,
+          "event": [
+            "plate",
+            "stamp0"
+          ]
+        },
+        {
+          "tick": 106,
+          "x": 310,
+          "feet": 466,
+          "floor": 0,
+          "event": [
+            "copy"
+          ]
+        },
+        {
+          "tick": 181,
+          "x": 310,
+          "feet": 466,
+          "floor": 0,
+          "event": [
+            "plate"
+          ]
+        },
+        {
+          "tick": 267,
+          "x": 400.629,
+          "feet": 460.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 329,
+          "x": 556.662,
+          "feet": 355.05,
+          "floor": -1,
+          "event": [
+            "stamp1"
+          ]
+        },
+        {
+          "tick": 346,
+          "x": 599.446,
+          "feet": 405,
+          "floor": 4,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 348,
+          "x": 604.479,
+          "feet": 399.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 422,
+          "x": 790.712,
+          "feet": 328.542,
+          "floor": -1,
+          "event": [
+            "stamp2"
+          ]
+        },
+        {
+          "tick": 430,
+          "x": 810.846,
+          "feet": 358,
+          "floor": 2,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 444,
+          "x": 846.079,
+          "feet": 352.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 519,
+          "x": 1034.829,
+          "feet": 284,
+          "floor": 3,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 538,
+          "x": 1082.646,
+          "feet": 284,
+          "floor": 3,
+          "event": [
+            "signed"
+          ]
+        }
+      ],
+      "frameCounts": [
+        {
+          "hz": 30,
+          "frames": 135
+        },
+        {
+          "hz": 60,
+          "frames": 269
+        },
+        {
+          "hz": 120,
+          "frames": 538
+        },
+        {
+          "hz": "variable",
+          "frames": 250
+        }
+      ]
+    },
+    {
+      "name": "晚霞关",
+      "ticks": 634,
+      "stamps": 3,
+      "jumps": 5,
+      "fallbacks": 0,
+      "echoFrames": 140,
+      "events": [
+        {
+          "tick": 1,
+          "x": 419.832,
+          "feet": 471.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 69,
+          "x": 263.938,
+          "feet": 381,
+          "floor": 1,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 72,
+          "x": 256.388,
+          "feet": 375.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 117,
+          "x": 143.138,
+          "feet": 251.657,
+          "floor": -1,
+          "event": [
+            "stamp0"
+          ]
+        },
+        {
+          "tick": 139,
+          "x": 96.771,
+          "feet": 281,
+          "floor": 2,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 140,
+          "x": 96.254,
+          "feet": 281,
+          "floor": 2,
+          "event": [
+            "plate",
+            "bell"
+          ]
+        },
+        {
+          "tick": 159,
+          "x": 420,
+          "feet": 477,
+          "floor": 0,
+          "event": [
+            "copy"
+          ]
+        },
+        {
+          "tick": 298,
+          "x": 420,
+          "feet": 477,
+          "floor": 0,
+          "event": [
+            "plate",
+            "bell"
+          ]
+        },
+        {
+          "tick": 386,
+          "x": 495.529,
+          "feet": 471.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 398,
+          "x": 525.729,
+          "feet": 413.932,
+          "floor": -1,
+          "event": [
+            "bell"
+          ]
+        },
+        {
+          "tick": 443,
+          "x": 638.979,
+          "feet": 356.932,
+          "floor": -1,
+          "event": [
+            "stamp1"
+          ]
+        },
+        {
+          "tick": 458,
+          "x": 676.729,
+          "feet": 393,
+          "floor": 4,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 472,
+          "x": 711.962,
+          "feet": 387.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 524,
+          "x": 842.829,
+          "feet": 266.904,
+          "floor": -1,
+          "event": [
+            "stamp2"
+          ]
+        },
+        {
+          "tick": 545,
+          "x": 895.679,
+          "feet": 311,
+          "floor": 5,
+          "event": [
+            "land"
+          ]
+        },
+        {
+          "tick": 556,
+          "x": 923.362,
+          "feet": 305.407,
+          "floor": -1,
+          "event": [
+            "leap"
+          ]
+        },
+        {
+          "tick": 634,
+          "x": 1119.662,
+          "feet": 248,
+          "floor": 3,
+          "event": [
+            "land",
+            "signed"
+          ]
+        }
+      ],
+      "frameCounts": [
+        {
+          "hz": 30,
+          "frames": 159
+        },
+        {
+          "hz": 60,
+          "frames": 317
+        },
+        {
+          "hz": 120,
+          "frames": 634
+        },
+        {
+          "hz": "variable",
+          "frames": 295
+        }
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "name": "风起台",
+      "falls": 1,
+      "finish": "active",
+      "respawn": 87
+    },
+    {
+      "name": "雾钟亭",
+      "falls": 1,
+      "finish": "active",
+      "respawn": 310,
+      "noEchoAttempts": 90
+    },
+    {
+      "name": "晚霞关",
+      "falls": 1,
+      "finish": "active",
+      "respawn": 420,
+      "noEchoAttempts": 90
+    }
+  ],
+  "agreementTicks": 6300,
+  "jump": {
+    "apexTick": 46,
+    "lift": 129.3430555555555,
+    "formula": 129.3430555555555,
+    "landingTick": 92,
+    "start": 473
+  },
+  "edges": {
+    "grace": 12,
+    "buffer": 15,
+    "oneWay": true,
+    "fastLanding": true
+  },
+  "relay": {
+    "period": 498,
+    "activePerCycle": [
+      254,
+      281
+    ],
+    "overlapPerCycle": 154,
+    "restart": true,
+    "pause": true
+  },
+  "rollingCap": 1080,
+  "optional": {
+    "station": 1,
+    "jumpSteps": [
+      24,
+      114,
+      193,
+      307
+    ],
+    "rightThroughout": true,
+    "deliveredAt": 403,
+    "seals": 2,
+    "mask": 5
+  }
+}

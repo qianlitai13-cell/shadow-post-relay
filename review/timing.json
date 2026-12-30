@@ -1,0 +1,65 @@
+{
+  "seed": 423641,
+  "cases": [
+    {
+      "station": 1,
+      "spread": 3,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 1,
+      "spread": 6,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 1,
+      "spread": 10,
+      "attempts": 200,
+      "signed": 191
+    },
+    {
+      "station": 2,
+      "spread": 3,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 2,
+      "spread": 6,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 2,
+      "spread": 10,
+      "attempts": 200,
+      "signed": 197
+    },
+    {
+      "station": 3,
+      "spread": 3,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 3,
+      "spread": 6,
+      "attempts": 200,
+      "signed": 200
+    },
+    {
+      "station": 3,
+      "spread": 10,
+      "attempts": 200,
+      "signed": 194
+    }
+  ],
+  "totals": {
+    "attempts": 1800,
+    "signed": 1782,
+    "missed": 18
+  },
+  "signedWithFewerStamps": 0
+}
