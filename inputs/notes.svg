@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="780" viewBox="0 0 1230 780" role="img" aria-labelledby="n d">
+ <title id="n">叠影信差 · 美术与时序参考</title>
+ <desc id="d">山地邮局、信差、青色影子和第三站的两次行进路线。下方标明接力桥的重叠时段。</desc>
+ <defs>
+  <g id="rider" stroke="#292e2e" stroke-linejoin="round" stroke-width="3">
+   <path d="M-9 -25l2 22h9m8-20 8 19h8" fill="none" stroke-width="8"/>
+   <rect x="-28" y="-46" width="23" height="31" rx="6" fill="#ab7550"/>
+   <path d="M-17 -44L9 -47L20 -19L-18 -16Z" fill="currentColor"/>
+   <path d="M-10 -40L12 -21" stroke-width="5"/>
+   <path d="M-10 -48Q-31 -52 -58 -41L-44 -40L-48 -33L-10 -37Z" fill="currentColor"/>
+   <path d="M-19 -68Q-10 -91 14 -80Q36 -75 22 -53Q13 -41 -14 -49Z" fill="#ffdb9e"/>
+   <path d="M-24 -65Q-25 -94 1 -96Q16 -96 22 -78L36 -75Q19 -65 -24 -65Z" fill="#235049"/>
+   <path d="M-22 -71L21 -79" stroke="#f5b449" stroke-width="5"/>
+   <circle cx="6" cy="-80" r="7" fill="#f5b449"/>
+   <circle cx="14" cy="-60" r="2"/>
+  </g>
+  <pattern id="dash" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><rect width="3" height="7" fill="#214e47" opacity=".25"/></pattern>
+  <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b44228"/></marker>
+ </defs>
+ <rect width="1230" height="780" fill="#f7f0de"/>
+ <g font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#163831">
+  <text x="50" y="65" font-size="34" font-weight="bold">叠影信差</text>
+  <text x="1180" y="62" text-anchor="end">邮路设计笔记　/　信差与接力桥</text>
+  <path d="M50 92H1180 M376 125V719 M410 499H1180" stroke="#b6b29e" fill="none"/>
+  <text x="52" y="151" font-size="22" font-weight="700">谁能投递？</text>
+  <use href="#rider" x="189" y="312" color="#ef6337"/>
+  <text x="52" y="356" font-weight="bold">信差　/　橘红</text><text x="52" y="388">短斗篷、邮袋、深色帽檐。</text><text x="52" y="416">可以收邮戳、踩踏板、投信。</text>
+  <circle cx="190" cy="542" r="76" fill="#8ce5d6" opacity=".42"/>
+  <use href="#rider" color="#1cc9bf" transform="translate(190 592) scale(-1 1)" opacity=".7"/>
+  <text x="52" y="649" font-weight="bold">影子　/　青蓝</text><text x="52" y="680">回放上一段脚步，只能压踏板。</text><text x="52" y="708">以光晕和残迹作额外区分。</text>
+  <text x="413" y="151" font-size="22" font-weight="bold">晚霞关　/　先向左，再向右</text>
+  <rect x="414" y="177" width="762" height="287" rx="9" fill="#eddfc6"/>
+  <path d="M414 399L490 311L557 374L613 254L687 362L760 297L824 336L925 267L1046 350L1176 284V465H414Z" fill="#d3cdb7"/>
+  <g transform="translate(424 96) scale(.61)">
+   <path d="M0 281H157V600H0ZM188 381H297V600H188ZM335 477H532V600H335ZM1034 248H1235V600H1034Z" fill="#24554d"/>
+   <path d="M0 281H157M188 381H297M335 477H532M1034 248H1235" fill="none" stroke="#c89846" stroke-width="10"/>
+   <path d="M52 278H144" stroke="#f9cc53" stroke-width="15"/>
+   <path d="M615 393H734M817 311H939" stroke="#287e80" stroke-width="14" stroke-dasharray="11 3"/>
+   <path d="M420 469Q338 244 265 373Q179 155 97 275" fill="none" stroke="#257d80" stroke-width="6" stroke-dasharray="9 7"/>
+   <path d="M477 467Q550 254 675 386Q774 167 883 301Q994 106 1117 239" stroke="#b44228" fill="none" stroke-width="5" marker-end="url(#arr)"/>
+   <use href="#rider" transform="translate(414 474) scale(-.83 .83)" color="#ec5129"/>
+   <use href="#rider" transform="translate(125 273) scale(-.83 .83)" color="#18c1ae" opacity=".66"/>
+   <g fill="#f4edcd" text-anchor="middle" font-weight="bold" font-size="26">
+    <text x="85" y="336">踏板</text><text x="426" y="536">起点</text><text x="1120" y="304">终点</text>
+   </g>
+  </g>
+  <text x="415" y="544" font-size="21" font-weight="bold">踏板持续按下　/　循环 498 帧</text>
+  <text x="1172" y="542" text-anchor="end">120 帧为一秒</text>
+  <g transform="translate(519 592)">
+   <path d="M0 0H647M0 56H647" stroke="#d8cdb7" stroke-width="22"/>
+   <rect x="0" y="-11" width="330.2" height="22" fill="#47908b"/>
+   <rect x="130" y="45" width="365.3" height="22" fill="#c56237"/>
+   <rect x="130" y="-15" width="200.2" height="85" fill="url(#dash)"/>
+   <text x="-104" y="6">第一座</text><text x="-104" y="62">第二座</text>
+   <path d="M0 77V86 M130 77V86 M330 77V86 M495 77V86 M647 77V86" stroke="#45584d" stroke-width="2"/>
+   <g text-anchor="middle"><text x="0" y="111">0</text><text x="130" y="111">100</text><text x="330" y="111">254</text><text x="495" y="111">381</text><text x="647" y="111">498</text></g>
+  </g>
+  <text x="416" y="748" font-size="15">斜线区间两座桥都可踩。人物和弧线是示意，计算以坐标表和固定时间步为准。</text>
+ </g>
+</svg>
